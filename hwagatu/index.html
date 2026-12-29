@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>화가투: 풍류 한 판</title>
+<meta name="description" content="좌장이 읊는 시조와 절기, 팔도 이야기를 듣고 답이 되는 그림패를 먼저 짚는 우리 옛 놀이">
+<meta property="og:title" content="화가투: 풍류 한 판">
+<meta property="og:description" content="시조를 읊고, 절기를 읽고, 팔도를 만나다. 우리 옛 놀이 화가투를 한 판.">
+<meta property="og:image" content="https://goseram.com/hwagatu/header.jpg">
+<meta property="og:url" content="https://goseram.com/hwagatu/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/hwagatu/icon.png">
+<style>
+body{margin:0;background:#f3ead7;color:#2a2420;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.8}
+main{max-width:760px;margin:0 auto;padding:0 24px 64px}
+.head{width:100%;display:block;border-radius:0 0 18px 18px}
+.top{display:flex;align-items:center;gap:20px;margin:28px 0 8px}
+.top img{width:96px;height:96px;border-radius:22px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+h1{color:#8b1e1e;font-size:1.9em;margin:0;line-height:1.3}
+.sub{color:#6e6253;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+.btn{flex:1 1 220px;text-align:center;padding:16px 12px;border-radius:12px;text-decoration:none;font-weight:600;font-size:1.05em}
+.play{background:#56705a;color:#fff}.apple{background:#2a2420;color:#fff}
+.soon{opacity:.55;cursor:default}.note{color:#6e6253;font-size:.95em;margin:-12px 0 0}
+.btn.mine{outline:3px solid #8b1e1e;outline-offset:2px}
+h2{color:#8b1e1e;font-size:1.2em;margin:32px 0 4px}
+footer{margin-top:48px;color:#6e6253;font-size:.9em}a{color:#8b1e1e}
+</style></head>
+<body>
+<img class="head" src="/hwagatu/header.jpg" alt="버드나무 아래 그림패를 든 선비">
+<main>
+<div class="top"><img src="/hwagatu/icon.png" alt=""><div><h1>화가투: 풍류 한 판</h1><p class="sub">시조를 읊고, 절기를 읽고, 팔도를 만나다</p></div></div>
+<div class="btns">
+<!-- 출시 전 임시(2026-12-29) — 스토어에 오르면 a 링크로 바꾼다: Play https://play.google.com/store/apps/details?id=com.goseram.hwagatu , App Store https://apps.apple.com/kr/app/id(Apple ID) -->
+<span class="btn play soon" id="play">Google Play · 출시 준비 중</span>
+<span class="btn apple soon" id="apple">App Store · 출시 준비 중</span>
+</div>
+<p class="note">곧 Google Play와 App Store에 나옵니다. 출시 소식은 이 페이지에서 알려 드리겠습니다.</p>
+<p>화가투(花歌鬪)는 시조를 읊으면 그 끝 구절이 적힌 패를 먼저 찾아 짚던 우리 옛 놀이입니다. 「화가투: 풍류 한 판」은 이 놀이를 오늘의 손끝으로 옮겼습니다.</p>
+<p>좌장이 문제를 세 번에 나누어 읽습니다. 첫 구절에서 답을 알아보면 높은 점수를, 끝까지 들어야 안다면 빠르기로 겨룹니다.</p>
+<h2>세 가지 판</h2>
+<p>시조 — 옛 시조 서른 수의 종장 패 찾기<br>절기 — 스물네 절기 맞히기<br>팔도 — 세 가지 이야기로 고장 맞히기</p>
+<h2>오늘의 화가투</h2>
+<p>날마다 모두가 같은 문제로 겨룹니다. 동무가 보낸 기록이 있다면, 같은 문제로 견주어 보세요.</p>
+<h2>풍류 도전장</h2>
+<p>동무에게서 도전장을 받으셨나요? 답은 적혀 있지 않습니다. 화가투 한 판으로 직접 겨루어 확인해 보세요.</p>
+<h2>명인전</h2>
+<p>농부와 보부상, 훈장, 그리고 부채 뒤에 얼굴을 감춘 명인이 차례로 기다립니다.</p>
+<footer>고세람 · <a href="/hwagatu/privacy/">개인정보처리방침</a> · <a href="mailto:info@goseram.com">info@goseram.com</a></footer>
+</main>
+<script>
+// 폰을 보고 맞는 스토어 단추를 앞세운다(자동으로 넘기지는 않음 — 링크 미리보기·PC 에서도 페이지가 보이게)
+var u=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1), and=/Android/.test(u);
+if(ios||and){var me=document.getElementById(ios?'apple':'play');me.classList.add('mine');me.parentNode.insertBefore(me,me.parentNode.firstChild);}
+</script>
+</body></html>
